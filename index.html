@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Relógio Pomodoro</title>
+    <link rel="stylesheet" href="styless.css">
+</head>
+
+<body>
+  <div class="container">
+    <div class="relogio">
+        <div>
+            <span id="horas">00</span>
+            <span class="tempo">horas</span>
+        </div>
+        <div>
+            <span id="minutos">00</span>
+            <span class="tempo">minutos</span>
+        </div>
+        <div>
+            <span id="segundos">00</span>
+            <span class="tempo">segundos</span>
+        </div>
+    </div>
+
+    <p id="mensagem"></p>
+    <div id="contador">Pomodoros concluídos: <span id="ciclos">0</span></div>
+
+
+    <div class="botoes">
+        <button id="startBtn">Iniciar Pomodoro</button>
+        <button id="infoBtn">O que é Pomodoro?</button>
+    </div>
+</div>
+
+
+        
+    <!-- Modal explicativo -->
+    <div id="modal" class="modal">
+        <div class="modal-content">
+            <span id="closeModal" class="close">&times;</span>
+            <h2>O que é o método Pomodoro?</h2>
+
+            <p>
+                O <strong>Método Pomodoro</strong> é uma técnica de gestão de tempo criada no final dos anos 1980 por
+                <strong>Francesco Cirillo</strong>. O nome vem de um cronômetro de cozinha em formato de tomate
+                (“pomodoro” em italiano), que ele usava para medir seus períodos de foco.
+            </p>
+
+            <p>
+                A ideia central é simples: dividir o trabalho em blocos de tempo — chamados de
+                <strong>“pomodoros”</strong> — geralmente de <strong>25 minutos</strong>, seguidos por uma
+                <strong>pausa curta</strong> de cerca de <strong>5 minutos</strong>. A cada quatro pomodoros,
+                recomenda-se uma pausa mais longa, entre <strong>15 e 30 minutos</strong>.
+            </p>
+
+            <p>
+                Durante cada pomodoro, o objetivo é manter <strong>foco total</strong> na tarefa, sem distrações.
+                Quando o tempo termina, o sino toca e é hora de descansar um pouco — isso ajuda o cérebro a processar
+                melhor o que foi feito e manter a energia ao longo do dia.
+            </p>
+
+            <p>
+                Esse método é muito usado por estudantes, profissionais e criativos porque melhora a
+                <strong>produtividade</strong>, reduz a <strong>procrastinação</strong> e ajuda a manter o
+                <strong>equilíbrio entre foco e descanso</strong>.
+            </p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
